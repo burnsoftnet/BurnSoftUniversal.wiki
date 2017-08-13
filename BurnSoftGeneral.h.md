@@ -44,8 +44,40 @@ The BurnSoftGeneral Class has a number of Misc Subs and Functions that is mostly
 <td>Get the Current Date and Time Stampe and have it returned in a connected format</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>copyFileFromFilePath</td>
+<td>Simplify the copy and replace method with overwriteoption</td>
+</tr>
+<tr>
+<td>DeleteFileByPath</td>
+<td>Pass the path and file to delete that file</td>
+</tr>
+<tr>
+<td>getCertainFilefromPath</td>
+<td>Load all the files in the target path that have a certain type of extension</td>
+</tr>
+<tr>
+<td>getCertainFilesFromDocumentsByExtension</td>
+<td>Load all the files in the Local docuemtns directory by a certain extention</td>
+</tr>
+<tr>
+<td>returnFullPathwithFileName</td>
+<td>Return Full Path of App Documents with file name attached</td>
+</tr>
+<tr>
+<td>copyFileFrom</td>
+<td>Simplify the copy and replace method with overwriteoption</td>
+</tr>
+<tr>
+<td>createDirectoryIfNotExists</td>
+<td>Create a directory if it doesn't already exist</td>
+</tr>
+<tr>
+<td>convertBOOLtoString</td>
+<td>Convert a boolean value to string Yes or No</td>
+</tr>
+<tr>
+<td>getFileExtensionbyPath</td>
+<td>Get the extension of the file from the full path</td>
 </tr>
 <tr>
 <td></td>
