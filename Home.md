@@ -19,4 +19,12 @@ A variety of subs and function used for iOS or OSx application that were commonl
 <td><a href="https://github.com/burnsoftnet/BurnSoftUniversal/wiki/DBManager.h">DBManager.h</a></td>
 <td>Simple Database operations using SQLITE</td>
 </tr>
+<tr>
+<td><a href="https://github.com/burnsoftnet/BurnSoftUniversal/wiki/BurnSoftFileSystem.h">BurnSoftFileSystem.h</a></td>
+<td>The BurnSoftFileSystem.h Contain a number use file operation functions</td>
+</tr>
+<tr>
+<td><a href="https://github.com/burnsoftnet/BurnSoftUniversal/wiki/BurnSoftFormFunctions.h">BurnSoftFormFunctions.h</a></td>
+<td>The BurnSoftFormFunctions.h contains border formats and Alert Message Box, mostly used for iOS apps.</td>
+</tr>
 </table>
